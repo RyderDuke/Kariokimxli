@@ -1,0 +1,38 @@
+```
+# Dependencies
+vendor/
+composer.lock
+
+# Logs
+*.log
+error_log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+*.cache
+
+# Build/compiled
+build/
+dist/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+```
